@@ -14,7 +14,7 @@ When you interact with a cooking slot on a campfire or stove, the game opens the
 ## Requirements
 
 - The Long Dark v2.60
-- MelonLoader 0.7.2
+- MelonLoader v0.7.2
 
 ## Installation
 
