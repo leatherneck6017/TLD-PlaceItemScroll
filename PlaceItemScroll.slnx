@@ -5,6 +5,8 @@
   </Folder>
   <Folder Name="/Solution Items/imgs/">
     <File Path="imgs/PlaceItemScroll-demo.gif" />
+    <File Path="imgs/PlaceItemScroll-thumbnail.png" />
+    <File Path="imgs/PlaceItemScroll-thumbnail-4k.png" />
   </Folder>
   <Project Path="src/PlaceItemScroll/PlaceItemScroll.csproj" />
 </Solution>
