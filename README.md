@@ -1,13 +1,13 @@
 # Place Item Scroll
 
-When you interact with a cooking slot on a campfire or stove, the game opens the PLACE ITEM picker. In vanilla you move through it by clicking the < and > arrows on either side of the item or pressing A and D, but the mouse wheel does nothing. Place Item Scroll fixes that. Scroll up for the previous item, scroll down for the next one, then hit SELECT like you normally would.
+When you interact with a cooking slot on a campfire or stove, the game opens the PLACE ITEM picker. In vanilla you move through it by clicking the < and > arrows on either side of the item or pressing < or >, but the mouse wheel does nothing. Place Item Scroll fixes that. Scroll up for the previous item, scroll down for the next one, then hit SELECT like you normally would.
 
 ## Features
 
 - Mouse wheel scrolling in the PLACE ITEM picker on campfires and stoves.
 - Wheel up acts like the < arrow and wheel down acts like the > arrow, so the item name, condition and weight update just like they do when you click.
 - It also works when you pick a pot or can to boil water, since the game uses the same picker for that.
-- The weapon picker during a wolf struggle is left alone.
+- The weapon picker during a animal struggle is left alone.
 
 ## Requirements
 
