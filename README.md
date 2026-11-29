@@ -7,7 +7,7 @@ When you interact with a cooking slot on a campfire or stove, the game opens the
 - Mouse wheel scrolling in the PLACE ITEM picker on campfires and stoves.
 - Wheel up acts like the < arrow and wheel down acts like the > arrow, so the item name, condition and weight update just like they do when you click.
 - It also works when you pick a pot or can to boil water, since the game uses the same picker for that.
-- The weapon picker during a animal struggle is left alone.
+- The weapon picker during an animal struggle is left alone.
 
 ## Requirements
 
