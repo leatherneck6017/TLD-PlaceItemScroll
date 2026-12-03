@@ -1,5 +1,8 @@
 # Place Item Scroll
 
+[![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-PlaceItemScroll/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-PlaceItemScroll/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/latest)
+
 When you interact with a cooking slot on a campfire or stove, the game opens the PLACE ITEM picker. In vanilla you move through it by clicking the < and > arrows on either side of the item or pressing the left and right arrow keys, but the mouse wheel does nothing. Place Item Scroll fixes that. Scroll up for the previous item, scroll down for the next one, then hit SELECT like you normally would.
 
 ![Scrolling through the PLACE ITEM picker with the mouse wheel](imgs/PlaceItemScroll-demo.gif)
