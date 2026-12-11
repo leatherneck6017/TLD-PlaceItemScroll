@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.1.0
 
-- 09-Dec-26: HOME jumps straight to the first item in the PLACE ITEM picker and END jumps straight to the last one, so you don't have to keep scrolling through a long list with the wheel.
+- 10-Dec-26: HOME jumps straight to the first item in the PLACE ITEM picker and END jumps straight to the last one, so you don't have to keep scrolling through a long list with the wheel.
 
 ## 1.0.0
 
